@@ -3,28 +3,43 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Profile</title>
+    <title>DevOps Engineer | Profile</title>
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
-    <div class="profile-card">
-        <img src="C:\Users\EDUCATION\Desktop\Rahul Kumar\Learning\my project" alt="Profile Picture" class="profile-img">
-
-        <h1 id="name">Rahul Kumar</h1>
-        <p class="title">DevOps Engineer</p>
-
-        <p class="bio">
-            Hi! I am a passionate DevOps Engineer learning AWS, Docker, Git &GitHub, Kuberneties etc.
-            I love creating pipelines and deploying new projects.
-        </p>
-
-        <div class="buttons">
-            <button onclick="showMessage()">Contact Me</button>
-            <a href="https://github.com/rahul-kumar-2k" target="_blank">GitHub</a>
+    <div class="card">
+        <div class="avatar">
+            <img src="rahulpic.jpeg" alt="Profile">
         </div>
 
-        <p id="message"></p>
+        <h1>Rahul Kumar</h1>
+        <h3>DevOps Engineer</h3>
+
+        <p class="bio">
+            DevOps Engineer with experience in CI/CD pipelines, cloud infrastructure,
+            containerization, and automation. Passionate about building scalable and
+            reliable systems.
+        </p>
+
+        <div class="skills">
+            <span>Linux</span>
+            <span>AWS</span>
+            <span>Docker</span>
+            <span>Kubernetes</span>
+            <span>Terraform</span>
+            <span>Jenkins</span>
+            <span>Git</span>
+        </div>
+
+        <div class="links">
+            <a href="https://github.com/rahul-kumar-2k">GitHub</a>
+            <a href="https://www.linkedin.com/in/rahul-kumar1203">LinkedIn</a>
+        </div>
+
+        <button onclick="connect()">Let's Connect 🚀</button>
+        <p id="msg"></p>
     </div>
 
     <script src="script.js"></script>
